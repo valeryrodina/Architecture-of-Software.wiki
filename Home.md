@@ -31,7 +31,7 @@
    * просматривать полученные заявки
 
 # 2. Разработка вариантов использования (обобщенная диаграмма прецедентов)
-![](https://camo.githubusercontent.com/24ae753fb1f1b1c51925a80d4defd958978792bd/687474703a2f2f79756d6c2e6d652f63383237633461382e706e67)
+![](https://github.com/valeryrodina/Architecture-of-Software/blob/master/Untitled%20Diagram.png)
 
 # 3. Подробное описание всех вариантов использования 
 * **Менеджер**
