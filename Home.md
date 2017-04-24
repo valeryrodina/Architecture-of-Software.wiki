@@ -30,7 +30,6 @@
    * делать заключение о здоровье для клиентов
    * просматривать полученные заявки
 
-https://www.draw.io/#Hvaleryrodina%2FArchitecture-of-Software%2Fmaster%2FUntitled%20Diagram.xml
 # 2. Разработка вариантов использования (обобщенная диаграмма прецедентов)
 ![](https://camo.githubusercontent.com/24ae753fb1f1b1c51925a80d4defd958978792bd/687474703a2f2f79756d6c2e6d652f63383237633461382e706e67)
 
