@@ -132,4 +132,4 @@
 ![](https://github.com/valeryrodina/Architecture-of-Software/blob/master/Diagramofclasses.png)
 
 # 5. Разработка динамической объектной модели предметной области (диаграмма последовательности)
-![](https://)
+![](https://github.com/valeryrodina/Architecture-of-Software/blob/master/Diagram3.png)
