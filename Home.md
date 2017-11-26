@@ -207,13 +207,13 @@ activate Тренер
 deactivate Тренер
 
 # 6. Архитектура
-* Слой бизнес-логики (пакет [logiclayer](https://github.com/valeryrodina/Architecture-of-Software/tree/master/src/fitnessclub/logiclayer))
+* Слой бизнес-логики (смотреть пакет [logiclayer](https://github.com/valeryrodina/Architecture-of-Software/tree/master/src/fitnessclub/logiclayer))
 
 Для данного проекта был выбран шаблон бизнес-логики "Сценарий транзакции", поскольку он наиболее удачно сочетается с простыми схемами организации слоя источника данных, определяет четкие границы транзакций, а также хорошо подходит для проектов небольшого масштаба.
-* Слой доступа к данным (пакет [datalayer](https://github.com/valeryrodina/Architecture-of-Software/tree/master/src/fitnessclub/datalayer))
+* Слой доступа к данным (смотреть пакет [datalayer](https://github.com/valeryrodina/Architecture-of-Software/tree/master/src/fitnessclub/datalayer))
 
 В качестве архитектурного шаблона уровня доступа к данным выбран шаблон "Шлюз таблицы данных". Данный шаблон хорошо сочетается с шаблоном "Сценарий транзакции", а также является очень простым, что хорошо подходит под текущий проект.
-* Сервисный слой (пакет [servicelayer](https://github.com/valeryrodina/Architecture-of-Software/tree/master/src/fitnessclub/servicelayer))
+* Сервисный слой (смотреть пакет [servicelayer](https://github.com/valeryrodina/Architecture-of-Software/tree/master/src/fitnessclub/servicelayer))
 
 Для реализации сервисного слоя был выбран паттерн Фасад, поскольку он очень хорошо вписывается в слоеную архитектуру приложения, предоставляет универсальнй доступ к классам подсистемы и снижает зависимость подсистем. Данный паттерн позволяет четко разграничить код интерфейса приложения и код основной логики, что положительно сказывается на понимании кода и удобстве его последующих изменений.
-* Интерфейсный слой (пакет [interfacelayer](https://github.com/valeryrodina/Architecture-of-Software/tree/master/src/fitnessclub/interfacelayer))
+* Интерфейсный слой (смотреть пакет [interfacelayer](https://github.com/valeryrodina/Architecture-of-Software/tree/master/src/fitnessclub/interfacelayer))
